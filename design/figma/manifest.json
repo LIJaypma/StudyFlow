@@ -1,0 +1,15 @@
+{
+  "name": "StudyFlow Lite · ЛР6–8",
+  "id": "1586602143658031275",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": [
+    "figma"
+  ],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": [
+      "none"
+    ]
+  }
+}

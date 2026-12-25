@@ -1,0 +1,210 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+  <diagram name="Дерево компонентов профиля" id="profile-tree">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageWidth="1500" pageHeight="900" background="#FFFFFF">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="brand" value="STUDYFLOW     /     06" style="text;rounded=0;arcSize=20;fillColor=none;strokeColor=none;fontSize=16;fontColor=#6747AF;fontStyle=1;fontFamily=Arial;align=left;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="42" y="24" width="1416" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Дерево компонентов профиля" style="text;rounded=0;arcSize=20;fillColor=none;strokeColor=none;fontSize=34;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=left;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="42" y="61" width="1416" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sub" value="Структура макета • В React общий каркас создаёт Protected, а Profile выводит пользователя и предметы из задач." style="text;rounded=0;arcSize=20;fillColor=none;strokeColor=none;fontSize=18;fontColor=#575970;fontStyle=0;fontFamily=Arial;align=left;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="42" y="118" width="1416" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="page" value="ProfilePage" style="rounded=1;arcSize=20;fillColor=#252344;strokeColor=none;fontSize=18;fontColor=#FFFFFF;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="590" y="198" width="320" height="82" as="geometry" />
+        </mxCell>
+        <mxCell id="branch0" value="Sidebar" style="rounded=1;arcSize=20;fillColor=#6747AF;strokeColor=none;fontSize=18;fontColor=#FFFFFF;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="65.0" y="365" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="edge7" edge="1" source="page" target="branch0" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="322" />
+              <mxPoint x="210.0" y="322" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch0-0" value="Logo" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="480" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge9" edge="1" source="branch0" target="branch0-0" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="49.0" y="399" />
+              <mxPoint x="49.0" y="511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch0-1" value="NavItem" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="572" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge11" edge="1" source="branch0" target="branch0-1" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="49.0" y="399" />
+              <mxPoint x="49.0" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch0-2" value="SessionProgress" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="100.0" y="664" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge13" edge="1" source="branch0" target="branch0-2" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="49.0" y="399" />
+              <mxPoint x="49.0" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch1" value="Header" style="rounded=1;arcSize=20;fillColor=#6747AF;strokeColor=none;fontSize=18;fontColor=#FFFFFF;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="425.0" y="365" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="edge15" edge="1" source="page" target="branch1" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="322" />
+              <mxPoint x="570.0" y="322" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch1-0" value="PageTitle" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="460.0" y="480" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge17" edge="1" source="branch1" target="branch1-0" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="409.0" y="399" />
+              <mxPoint x="409.0" y="511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch1-1" value="NotificationButton" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="460.0" y="572" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge19" edge="1" source="branch1" target="branch1-1" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="409.0" y="399" />
+              <mxPoint x="409.0" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch1-2" value="UserButton" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="460.0" y="664" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge21" edge="1" source="branch1" target="branch1-2" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="409.0" y="399" />
+              <mxPoint x="409.0" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch2" value="ProfileCard" style="rounded=1;arcSize=20;fillColor=#6747AF;strokeColor=none;fontSize=18;fontColor=#FFFFFF;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="785.0" y="365" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="edge23" edge="1" source="page" target="branch2" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="322" />
+              <mxPoint x="930.0" y="322" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch2-0" value="Avatar" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="820.0" y="480" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge25" edge="1" source="branch2" target="branch2-0" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="769.0" y="399" />
+              <mxPoint x="769.0" y="511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch2-1" value="PersonalInfo" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="820.0" y="572" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge27" edge="1" source="branch2" target="branch2-1" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="769.0" y="399" />
+              <mxPoint x="769.0" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch2-2" value="EducationInfo" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="820.0" y="664" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge29" edge="1" source="branch2" target="branch2-2" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="769.0" y="399" />
+              <mxPoint x="769.0" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch2-3" value="EditButton" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="820.0" y="756" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge31" edge="1" source="branch2" target="branch2-3" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="769.0" y="399" />
+              <mxPoint x="769.0" y="787" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch3" value="SubjectsPanel" style="rounded=1;arcSize=20;fillColor=#6747AF;strokeColor=none;fontSize=18;fontColor=#FFFFFF;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="1145.0" y="365" width="290" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="edge33" edge="1" source="page" target="branch3" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0.5;exitY=1;entryX=0.5;entryY=0;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="750" y="322" />
+              <mxPoint x="1290.0" y="322" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch3-0" value="SubjectList" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="1180.0" y="480" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge35" edge="1" source="branch3" target="branch3-0" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1129.0" y="399" />
+              <mxPoint x="1129.0" y="511" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch3-1" value="SubjectCard" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="1180.0" y="572" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge37" edge="1" source="branch3" target="branch3-1" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1129.0" y="399" />
+              <mxPoint x="1129.0" y="603" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="branch3-2" value="AddSubjectButton" style="rounded=1;arcSize=20;fillColor=#F0EBFB;strokeColor=none;fontSize=18;fontColor=#252344;fontStyle=1;fontFamily=Arial;align=center;verticalAlign=middle;html=0;" vertex="1" parent="1">
+          <mxGeometry x="1180.0" y="664" width="270" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="edge39" edge="1" source="branch3" target="branch3-2" parent="1" value="" style="edgeStyle=none;noEdgeStyle=1;rounded=0;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6747AF;exitX=0;exitY=0.5;entryX=0;entryY=0.5;fontSize=16;fontColor=#252344;labelBackgroundColor=#FFFFFF;html=0;">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1129.0" y="399" />
+              <mxPoint x="1129.0" y="695" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

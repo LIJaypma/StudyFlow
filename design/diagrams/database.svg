@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="685" viewBox="0 0 1160 685"><title>Рабочая база данных SQLite</title><rect width="100%" height="100%" fill="white"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="44" y="44.6" fill="#6747AF">STUDYFLOW     /     01</text>
+<text font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" x="44" y="97.9" fill="#252344">Рабочая база данных SQLite</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="44" y="141.3" fill="#575970">В приложении две таблицы. Внешний ключ указывает на владельца задачи.</text>
+<rect x="50" y="220" width="320" height="48" fill="#117361" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="210.0" y="251.7" fill="#FFFFFF">users</text>
+<rect x="50" y="268" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="78.0" y="290.25" fill="#6747AF">PK</text>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="110" y="290.6" fill="#252344">id</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="317.0" y="290.25" fill="#575970">INTEGER</text>
+<rect x="50" y="302" width="320" height="34" fill="#EEEDF6" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="110" y="324.6" fill="#252344">name</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="317.0" y="324.25" fill="#575970">TEXT</text>
+<rect x="50" y="336" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="78.0" y="358.25" fill="#6747AF">UQ</text>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="110" y="358.6" fill="#252344">email</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="317.0" y="358.25" fill="#575970">TEXT</text>
+<rect x="50" y="370" width="320" height="34" fill="#EEEDF6" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="110" y="392.6" fill="#252344">salt</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="317.0" y="392.25" fill="#575970">TEXT</text>
+<rect x="50" y="404" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="110" y="426.6" fill="#252344">passwordHash</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="317.0" y="426.25" fill="#575970">TEXT</text>
+<rect x="790" y="220" width="320" height="48" fill="#117361" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" x="950.0" y="251.7" fill="#FFFFFF">tasks</text>
+<rect x="790" y="268" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="818.0" y="290.25" fill="#6747AF">PK</text>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="290.6" fill="#252344">id</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="290.25" fill="#575970">INTEGER</text>
+<rect x="790" y="302" width="320" height="34" fill="#EEEDF6" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="700" text-anchor="middle" x="818.0" y="324.25" fill="#6747AF">FK</text>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="324.6" fill="#252344">userId</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="324.25" fill="#575970">INTEGER</text>
+<rect x="790" y="336" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="358.6" fill="#252344">title</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="358.25" fill="#575970">TEXT</text>
+<rect x="790" y="370" width="320" height="34" fill="#EEEDF6" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="392.6" fill="#252344">subject</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="392.25" fill="#575970">TEXT</text>
+<rect x="790" y="404" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="426.6" fill="#252344">due</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="426.25" fill="#575970">TEXT</text>
+<rect x="790" y="438" width="320" height="34" fill="#EEEDF6" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="460.6" fill="#252344">priority</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="460.25" fill="#575970">TEXT</text>
+<rect x="790" y="472" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="494.6" fill="#252344">minutes</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="494.25" fill="#575970">INTEGER</text>
+<rect x="790" y="506" width="320" height="34" fill="#EEEDF6" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="528.6" fill="#252344">description</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="528.25" fill="#575970">TEXT</text>
+<rect x="790" y="540" width="320" height="34" fill="#F6F5FB" stroke="none" rx="0.0"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="400" text-anchor="start" x="850" y="562.6" fill="#252344">done</text>
+<text font-family="Arial, sans-serif" font-size="15" font-weight="400" text-anchor="middle" x="1057.0" y="562.25" fill="#575970">INTEGER</text>
+<polyline points="790,319.0 570,319 570,285 370,285.0" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="370,285.0 381,290.0 381,280.0" fill="#6747AF"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="579.0" y="381.3" fill="#6747AF">tasks.userId → users.id</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="579.0" y="428.95" fill="#252344">Один студент • от 0 до N задач</text>
+<rect x="50" y="490" width="660" height="76" fill="#F0EBFB" stroke="none" rx="7.6000000000000005"/>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="380.0" y="523.58" fill="#252344">При удалении пользователя его задачи удаляются каскадно.</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="middle" x="380.0" y="544.32" fill="#252344">done хранит 0 или 1. В JSON передаётся false или true.</text>
+<text font-family="Arial, sans-serif" font-size="17" font-weight="400" text-anchor="start" x="52" y="632.95" fill="#575970">PK  первичный ключ      FK  внешний ключ      UQ  уникальное значение      •      server/schema.sql</text>
+</svg>

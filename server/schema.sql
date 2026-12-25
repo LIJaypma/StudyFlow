@@ -1,0 +1,20 @@
+PRAGMA foreign_keys=ON;
+CREATE TABLE IF NOT EXISTS users (
+ id INTEGER PRIMARY KEY,
+ name TEXT NOT NULL,
+ email TEXT NOT NULL UNIQUE,
+ salt TEXT NOT NULL,
+ passwordHash TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS tasks (
+ id INTEGER PRIMARY KEY AUTOINCREMENT,
+ userId INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+ title TEXT NOT NULL,
+ subject TEXT NOT NULL,
+ due TEXT NOT NULL,
+ priority TEXT NOT NULL CHECK(priority IN ('Низкий','Средний','Высокий')),
+ minutes INTEGER NOT NULL CHECK(minutes BETWEEN 1 AND 10080),
+ description TEXT NOT NULL DEFAULT '',
+ done INTEGER NOT NULL DEFAULT 0 CHECK(done IN (0,1))
+);
+CREATE INDEX IF NOT EXISTS by_owner ON tasks(userId);

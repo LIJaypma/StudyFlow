@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="925" viewBox="0 0 1510 925"><title>Маршруты приложения</title><rect width="100%" height="100%" fill="white"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="44" y="44.6" fill="#6747AF">STUDYFLOW     /     03</text>
+<text font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" x="44" y="97.9" fill="#252344">Маршруты приложения</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="44" y="141.3" fill="#575970">Зелёные экраны общедоступны. На фиолетовых экранах есть меню «Главная», «Органайзер», «Профиль» и «Выйти».</text>
+<rect x="50" y="240" width="300" height="82" fill="#117361" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="200.0" y="276.32" fill="#FFFFFF">Вход</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="200.0" y="298.28000000000003" fill="#FFFFFF">/login</text>
+<rect x="605" y="240" width="300" height="82" fill="#6747AF" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="755.0" y="276.32" fill="#FFFFFF">Главная</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="755.0" y="298.28000000000003" fill="#FFFFFF">/</text>
+<rect x="1160" y="240" width="300" height="82" fill="#6747AF" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1310.0" y="276.32" fill="#FFFFFF">Личный кабинет</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1310.0" y="298.28000000000003" fill="#FFFFFF">/profile</text>
+<rect x="605" y="498" width="300" height="82" fill="#6747AF" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="755.0" y="534.3199999999999" fill="#FFFFFF">Органайзер</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="755.0" y="556.28" fill="#FFFFFF">/tasks</text>
+<rect x="1160" y="498" width="300" height="82" fill="#6747AF" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1310.0" y="534.3199999999999" fill="#FFFFFF">Новая задача</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1310.0" y="556.28" fill="#FFFFFF">/tasks/new</text>
+<rect x="605" y="740" width="300" height="82" fill="#6747AF" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="755.0" y="776.3199999999999" fill="#FFFFFF">Изменить задачу</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="755.0" y="798.28" fill="#FFFFFF">/tasks/:id</text>
+<rect x="50" y="498" width="300" height="82" fill="#117361" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="200.0" y="534.3199999999999" fill="#FFFFFF">Страница 404</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="200.0" y="556.28" fill="#FFFFFF">*</text>
+<polyline points="350,281.0 605,281.0" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="605,281.0 594,276.0 594,286.0" fill="#6747AF"/>
+<text x="477.5" y="286.0" font-size="16" font-family="Arial,sans-serif" fill="#252344" text-anchor="middle" stroke="white" stroke-width="9" paint-order="stroke">Войти</text>
+<polyline points="905,281.0 1160,281.0" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1160,281.0 1149,276.0 1149,286.0" fill="#6747AF"/>
+<text x="1032.5" y="286.0" font-size="16" font-family="Arial,sans-serif" fill="#252344" text-anchor="middle" stroke="white" stroke-width="9" paint-order="stroke">Профиль</text>
+<polyline points="755.0,322 755.0,498" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="755.0,498 760.0,487 750.0,487" fill="#6747AF"/>
+<text x="755.0" y="415.0" font-size="16" font-family="Arial,sans-serif" fill="#252344" text-anchor="middle" stroke="white" stroke-width="9" paint-order="stroke">Все задачи</text>
+<polyline points="905,539.0 1160,539.0" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1160,539.0 1149,534.0 1149,544.0" fill="#6747AF"/>
+<text x="1032.5" y="544.0" font-size="16" font-family="Arial,sans-serif" fill="#252344" text-anchor="middle" stroke="white" stroke-width="9" paint-order="stroke">Добавить задачу</text>
+<polyline points="755.0,580 755.0,740" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="755.0,740 760.0,729 750.0,729" fill="#6747AF"/>
+<text x="755.0" y="665.0" font-size="16" font-family="Arial,sans-serif" fill="#252344" text-anchor="middle" stroke="white" stroke-width="9" paint-order="stroke">Название задачи</text>
+<polyline points="755.0,240 755,191 200,191 200.0,240" fill="none" stroke="#117361" stroke-width="2.5"/><polygon points="200.0,240 205.0,229 195.0,229" fill="#117361"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="478.0" y="217.6" fill="#117361">Выход / нет сеанса</text>
+<polyline points="200.0,498 200,365 680,365 680.0,322" fill="none" stroke="#117361" stroke-width="2.5"/><polygon points="680.0,322 675.0,333 685.0,333" fill="#117361"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="460.0" y="400.6" fill="#117361">На главную</text>
+<polyline points="1310.0,498 1310,415 830,415 830.0,498" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="830.0,498 835.0,487 825.0,487" fill="#6747AF"/>
+<polyline points="905,781.0 994,781 994,563.6 905,563.6" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="905,563.6 916,568.6 916,558.6" fill="#6747AF"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="1070.0" y="446.6" fill="#6747AF">Создать задачу / Отмена</text>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="1173.0" y="781.6" fill="#6747AF">Сохранить / Отмена</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="52" y="879.3" fill="#575970">Галочка и удаление меняют список на месте. Неизвестный адрес или отсутствующая задача открывают 404.</text>
+</svg>

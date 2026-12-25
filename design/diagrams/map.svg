@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="987" viewBox="0 0 1510 987"><title>Карта приложения</title><rect width="100%" height="100%" fill="white"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="start" x="44" y="44.6" fill="#6747AF">STUDYFLOW     /     04</text>
+<text font-family="Arial, sans-serif" font-size="34" font-weight="700" text-anchor="start" x="44" y="97.9" fill="#252344">Карта приложения</text>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="400" text-anchor="start" x="44" y="141.3" fill="#575970">Прототип Lite • Основные разделы, формы и действия студента. Данные в макете демонстрационные.</text>
+<rect x="45" y="200" width="282" height="82" fill="#252344" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="186.0" y="247.3" fill="#FFFFFF">Презентация</text>
+<rect x="427" y="200" width="282" height="82" fill="#252344" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="568.0" y="247.3" fill="#FFFFFF">Вход / регистрация</text>
+<rect x="805" y="200" width="282" height="82" fill="#252344" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="946.0" y="247.3" fill="#FFFFFF">Учебный профиль</text>
+<rect x="1180" y="200" width="282" height="82" fill="#252344" stroke="none" rx="8.200000000000001"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1321.0" y="247.3" fill="#FFFFFF">Главная</text>
+<polyline points="327,241.0 427,241.0" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="427,241.0 416,236.0 416,246.0" fill="#6747AF"/>
+<polyline points="709,241.0 805,241.0" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="805,241.0 794,236.0 794,246.0" fill="#6747AF"/>
+<polyline points="1087,241.0 1180,241.0" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1180,241.0 1169,236.0 1169,246.0" fill="#6747AF"/>
+<polyline points="568.0,282 568,322 1250.5,322 1250.5,282" fill="none" stroke="#117361" stroke-width="2.5"/><polygon points="1250.5,282 1245.5,293 1255.5,293" fill="#117361"/>
+<text font-family="Arial, sans-serif" font-size="16" font-weight="700" text-anchor="middle" x="860.0" y="349.6" fill="#117361">Вход с готовым профилем</text>
+<rect x="45" y="446" width="255" height="69" fill="#6747AF" stroke="none" rx="6.9"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="172.5" y="486.8" fill="#FFFFFF">Органайзер</text>
+<polyline points="1321.0,282 1321,395 172.5,395 172.5,446" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="172.5,446 177.5,435 167.5,435" fill="#6747AF"/>
+<rect x="45" y="550" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="172.5" y="588.8" fill="#252344">Добавить задачу</text>
+<polyline points="172.5,515 172.5,550" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="172.5,550 177.5,539 167.5,539" fill="#6747AF"/>
+<rect x="45" y="648" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="172.5" y="686.8" fill="#252344">Отметить сдачу</text>
+<polyline points="172.5,615 172.5,648" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="172.5,648 177.5,637 167.5,637" fill="#6747AF"/>
+<rect x="335" y="446" width="255" height="69" fill="#6747AF" stroke="none" rx="6.9"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="462.5" y="486.8" fill="#FFFFFF">Экзамены</text>
+<polyline points="1321.0,282 1321,395 462.5,395 462.5,446" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="462.5,446 467.5,435 457.5,435" fill="#6747AF"/>
+<rect x="335" y="550" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="462.5" y="588.8" fill="#252344">Добавить аттестацию</text>
+<polyline points="462.5,515 462.5,550" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="462.5,550 467.5,539 457.5,539" fill="#6747AF"/>
+<rect x="335" y="648" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="462.5" y="686.8" fill="#252344">Темы экзамена</text>
+<polyline points="335,480.5 318,480.5 318,680.5 335,680.5" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="335,680.5 324,675.5 324,685.5" fill="#6747AF"/>
+<rect x="335" y="746" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="462.5" y="784.8" fill="#252344">Добавить тему</text>
+<polyline points="462.5,713 462.5,746" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="462.5,746 467.5,735 457.5,735" fill="#6747AF"/>
+<rect x="335" y="844" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="462.5" y="882.8" fill="#252344">Отметить изученной</text>
+<polyline points="590,680.5 608,680.5 608,876.5 590,876.5" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="590,876.5 601,881.5 601,871.5" fill="#6747AF"/>
+<rect x="625" y="446" width="255" height="69" fill="#6747AF" stroke="none" rx="6.9"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="752.5" y="486.8" fill="#FFFFFF">Расписание</text>
+<polyline points="1321.0,282 1321,395 752.5,395 752.5,446" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="752.5,446 757.5,435 747.5,435" fill="#6747AF"/>
+<rect x="625" y="550" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="752.5" y="588.8" fill="#252344">Неделя и аудитории</text>
+<polyline points="752.5,515 752.5,550" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="752.5,550 757.5,539 747.5,539" fill="#6747AF"/>
+<rect x="915" y="446" width="255" height="69" fill="#6747AF" stroke="none" rx="6.9"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1042.5" y="486.8" fill="#FFFFFF">Профиль</text>
+<polyline points="1321.0,282 1321,395 1042.5,395 1042.5,446" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1042.5,446 1047.5,435 1037.5,435" fill="#6747AF"/>
+<rect x="915" y="550" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1042.5" y="588.8" fill="#252344">Мои предметы</text>
+<polyline points="1042.5,515 1042.5,550" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1042.5,550 1047.5,539 1037.5,539" fill="#6747AF"/>
+<rect x="915" y="648" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1042.5" y="686.8" fill="#252344">Каталог или свой предмет</text>
+<polyline points="1042.5,615 1042.5,648" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1042.5,648 1047.5,637 1037.5,637" fill="#6747AF"/>
+<rect x="1205" y="446" width="255" height="69" fill="#6747AF" stroke="none" rx="6.9"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1332.5" y="486.8" fill="#FFFFFF">Напоминания</text>
+<polyline points="1321.0,282 1321,395 1332.5,395 1332.5,446" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1332.5,446 1337.5,435 1327.5,435" fill="#6747AF"/>
+<rect x="1205" y="550" width="255" height="65" fill="#F0EBFB" stroke="none" rx="6.5"/>
+<text font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle" x="1332.5" y="588.8" fill="#252344">Сроки и экзамены</text>
+<polyline points="1332.5,515 1332.5,550" fill="none" stroke="#6747AF" stroke-width="2.5"/><polygon points="1332.5,550 1337.5,539 1327.5,539" fill="#6747AF"/>
+</svg>
