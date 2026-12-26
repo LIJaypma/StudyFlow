@@ -147,11 +147,3 @@ Content-Type: application/json
 | Концептуальные связи данных | [SVG](design/diagrams/data.svg) | [drawio](design/diagrams/data.drawio) |
 
 В рабочей базе существуют только users и tasks. В проектной модели предмет относится к учебному периоду, а период — к пользователю. В ней tasks.subjectId заменяет прямое указание владельца и названия предмета. Схема описывает возможное устройство всего прототипа и не применяется при запуске сервера.
-
-## Соответствие ЛР6–8
-
-| Требование | Реализация |
-|---|---|
-| ЛР6. Два хранилища и три действия с объектом | [useUserStore](src/stores/user.js), [useTasksStore](src/stores/tasks.js), методы add, edit и remove, [форма](src/components/Editor.jsx) и [результат в списке](src/components/Tasks.jsx). [Схема БД](design/diagrams/database.svg) |
-| ЛР7. Consta, переходы, личный кабинет, 404 | [Login](src/pages/Login.jsx), [Protected и TaskPage](src/main.jsx), [Profile и Missing со ссылкой на главную](src/pages/Cabinet.jsx), [карта маршрутов](design/diagrams/routes.svg) |
-| ЛР8. Вход, загрузка, создание, правка, удаление и смена статуса через API | [Вход и восстановление сеанса](src/stores/user.js), [toggle → edit → send](src/stores/tasks.js), [request](src/services/api.js), [сервер и сохранение](server/index.js) |
