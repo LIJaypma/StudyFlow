@@ -147,3 +147,16 @@ Content-Type: application/json
 | Концептуальные связи данных | [SVG](design/diagrams/data.svg) | [drawio](design/diagrams/data.drawio) |
 
 В рабочей базе существуют только users и tasks. В проектной модели предмет относится к учебному периоду, а период — к пользователю. В ней tasks.subjectId заменяет прямое указание владельца и названия предмета. Схема описывает возможное устройство всего прототипа и не применяется при запуске сервера.
+<<<<<<< HEAD
+=======
+
+## Распределение ответственности в команде
+
+| № | Роль | Зона ответственности | Основные файлы |
+|---|---|---|---|
+| 1 | Архитектор | Структура проекта, связи компонентов, модель данных, согласование API и архитектурные схемы | `design/diagrams/`, `server/schema.sql`, `src/main.jsx`, `README.md` |
+| 2 | Frontend | Страницы приложения, навигация, Consta UI Kit, защищённые маршруты и страница 404 | `main.jsx`, `Login.jsx`, `Cabinet.jsx`, `style.css` |
+| 3 | Frontend | Хранилища Zustand, формы, операции с задачами и взаимодействие с API | `stores/tasks.js`, `stores/user.js`, `Editor.jsx`, `services/api.js` |
+| 4 | Backend | Express, SQLite, авторизация, SQL-запросы и обработка ошибок сервера | `server/index.js`, `server/schema.sql`, `server/check.js`, `vite.config.js` |
+| 5 | UI/UX и тестирование | Макет Figma, отображение задач, проверка интерфейса, переходов и пользовательских сценариев | `design/figma/`, `design/atlas.html`, `Tasks.jsx`, `style.css`, `demo.js` |
+>>>>>>> cea4eee (Добавлена таблица с ролями нашей команды)
